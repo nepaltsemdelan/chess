@@ -1,0 +1,206 @@
+{
+   "alternativeMoves": {
+      "message": "Lances Alternativos"
+   },
+   "appDescription": {
+      "message": "Assistente de xadrez avançado com integração Stockfish para Chess.com. Mostra melhores lances, avaliações e análise de múltiplas linhas."
+   },
+   "appName": {
+      "message": "Stockfish Helper Chess"
+   },
+   "bestError": {
+      "message": "(erro: $1)"
+   },
+   "bestNoEngine": {
+      "message": "(sem engine)"
+   },
+   "bestNoMove": {
+      "message": "(sem lance)"
+   },
+   "bestSanUnavailable": {
+      "message": "(SAN indisponível)"
+   },
+   "buttonCopy": {
+      "message": "Copiar"
+   },
+   "copyFail": {
+      "message": "falhou"
+   },
+   "copyOk": {
+      "message": "copiado"
+   },
+   "eloPlaceholder": {
+      "message": "máx"
+   },
+   "helpEmailLabel": {
+      "message": "Email"
+   },
+   "helpTroubleSummary": {
+      "message": "Está com algum problema?"
+   },
+   "helpWhatsappLabel": {
+      "message": "WhatsApp"
+   },
+   "labelBackend": {
+      "message": "Backend"
+   },
+   "labelBestSan": {
+      "message": "Melhor (SAN)"
+   },
+   "labelDepth": {
+      "message": "Profundidade"
+   },
+   "labelElo": {
+      "message": "ELO"
+   },
+   "labelEval": {
+      "message": "Avaliação"
+   },
+   "labelFen": {
+      "message": "FEN"
+   },
+   "labelMultiLines": {
+      "message": "Mostrar Linhas"
+   },
+   "labelSkipEnemy": {
+      "message": "Pular Turno Inimigo"
+   },
+   "labelStartMove": {
+      "message": "Começar no Lance"
+   },
+   "labelStatus": {
+      "message": "Status"
+   },
+   "optionBestOnly": {
+      "message": "Apenas o melhor"
+   },
+   "optionTop3": {
+      "message": "Top 3"
+   },
+   "optionsCopyToken": {
+      "message": "Copiar token"
+   },
+   "optionsDocumentTitle": {
+      "message": "Opções do Stockfish Helper Chess"
+   },
+   "optionsHeroBadge": {
+      "message": "Opções da Extensão"
+   },
+   "optionsHeroBody": {
+      "message": "Esta página mostra o token salvo pela extensão para que o usuário possa consultar ou copiar quando precisar."
+   },
+   "optionsHeroTitle": {
+      "message": "Seu token fica visível apenas aqui."
+   },
+   "optionsLengthChars": {
+      "message": "$1 caracteres"
+   },
+   "optionsLoadingToken": {
+      "message": "Carregando token..."
+   },
+   "optionsMetaLength": {
+      "message": "Tamanho"
+   },
+   "optionsMetaSource": {
+      "message": "Origem"
+   },
+   "optionsMetaUpdated": {
+      "message": "Atualizado"
+   },
+   "optionsNoteNoTokenSaved": {
+      "message": "Se nenhum token aparecer, a extensão ainda não salvou um token neste navegador ou ele foi removido."
+   },
+   "optionsRefreshToken": {
+      "message": "Atualizar"
+   },
+   "optionsSourceLocal": {
+      "message": "Local"
+   },
+   "optionsSourceSync": {
+      "message": "Sincronizado"
+   },
+   "optionsSourceUnavailable": {
+      "message": "Indisponível"
+   },
+   "optionsStatusCopyFailed": {
+      "message": "Não foi possível copiar o token."
+   },
+   "optionsStatusCopyUnavailable": {
+      "message": "Nenhum token disponível para copiar."
+   },
+   "optionsStatusLoadFailed": {
+      "message": "Falha ao carregar o token."
+   },
+   "optionsStatusNoTokenFound": {
+      "message": "Nenhum token salvo foi encontrado."
+   },
+   "optionsStatusRefreshFailed": {
+      "message": "Falha ao atualizar o token."
+   },
+   "optionsStatusRefreshing": {
+      "message": "Atualizando token..."
+   },
+   "optionsStatusTokenCopied": {
+      "message": "Token copiado."
+   },
+   "optionsStatusTokenLoaded": {
+      "message": "Token carregado."
+   },
+   "optionsStatusTokenReadFailed": {
+      "message": "Não foi possível ler o token salvo."
+   },
+   "optionsToggleHide": {
+      "message": "Ocultar token"
+   },
+   "optionsToggleShow": {
+      "message": "Mostrar token"
+   },
+   "optionsTokenNotFound": {
+      "message": "Nenhum token encontrado."
+   },
+   "optionsTokenSectionBody": {
+      "message": "A página lê o token sincronizado primeiro e faz fallback para o token local quando necessário."
+   },
+   "optionsTokenSectionTitle": {
+      "message": "Token da Extensão"
+   },
+   "playingAs": {
+      "message": "Jogando de"
+   },
+   "rate5Cta": {
+      "message": "Avalie 5 estrelas"
+   },
+   "statusCalculating": {
+      "message": "calculando..."
+   },
+   "statusEngineInitFail": {
+      "message": "falha ao iniciar Stockfish"
+   },
+   "statusError": {
+      "message": "erro"
+   },
+   "statusFenExtractFail": {
+      "message": "falha ao extrair FEN"
+   },
+   "statusFenInvalidTransient": {
+      "message": "FEN inválido (temporário)"
+   },
+   "statusNoMove": {
+      "message": "sem lance"
+   },
+   "statusOk": {
+      "message": "ok"
+   },
+   "statusSkipped": {
+      "message": "Pulado (não é seu turno)"
+   },
+   "statusWaitingBoard": {
+      "message": "aguardando tabuleiro..."
+   },
+   "statusWaitingMove": {
+      "message": "Aguardando lance $1"
+   },
+   "uiTitle": {
+      "message": "Stockfish Helper Chess"
+   }
+}

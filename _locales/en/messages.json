@@ -1,0 +1,206 @@
+{
+   "alternativeMoves": {
+      "message": "Alternative Moves"
+   },
+   "appDescription": {
+      "message": "Advanced chess assistant with Stockfish integration for Chess.com. Shows best moves, evaluations, and multiple line analysis."
+   },
+   "appName": {
+      "message": "Stockfish Helper Chess"
+   },
+   "bestError": {
+      "message": "(error: $1)"
+   },
+   "bestNoEngine": {
+      "message": "(no engine)"
+   },
+   "bestNoMove": {
+      "message": "(no move)"
+   },
+   "bestSanUnavailable": {
+      "message": "(SAN unavailable)"
+   },
+   "buttonCopy": {
+      "message": "Copy"
+   },
+   "copyFail": {
+      "message": "failed"
+   },
+   "copyOk": {
+      "message": "copied"
+   },
+   "eloPlaceholder": {
+      "message": "max"
+   },
+   "helpEmailLabel": {
+      "message": "Email"
+   },
+   "helpTroubleSummary": {
+      "message": "Having any trouble?"
+   },
+   "helpWhatsappLabel": {
+      "message": "WhatsApp"
+   },
+   "labelBackend": {
+      "message": "Backend"
+   },
+   "labelBestSan": {
+      "message": "Best (SAN)"
+   },
+   "labelDepth": {
+      "message": "Depth"
+   },
+   "labelElo": {
+      "message": "ELO"
+   },
+   "labelEval": {
+      "message": "Eval"
+   },
+   "labelFen": {
+      "message": "FEN"
+   },
+   "labelMultiLines": {
+      "message": "Show Lines"
+   },
+   "labelSkipEnemy": {
+      "message": "Skip Enemy Turn"
+   },
+   "labelStartMove": {
+      "message": "Start from Move"
+   },
+   "labelStatus": {
+      "message": "Status"
+   },
+   "optionBestOnly": {
+      "message": "Best only"
+   },
+   "optionTop3": {
+      "message": "Top 3"
+   },
+   "optionsCopyToken": {
+      "message": "Copy token"
+   },
+   "optionsDocumentTitle": {
+      "message": "Stockfish Helper Chess Options"
+   },
+   "optionsHeroBadge": {
+      "message": "Extension Options"
+   },
+   "optionsHeroBody": {
+      "message": "This page shows the token saved by the extension so the user can view or copy it when needed."
+   },
+   "optionsHeroTitle": {
+      "message": "Your token is visible only here."
+   },
+   "optionsLengthChars": {
+      "message": "$1 characters"
+   },
+   "optionsLoadingToken": {
+      "message": "Loading token..."
+   },
+   "optionsMetaLength": {
+      "message": "Length"
+   },
+   "optionsMetaSource": {
+      "message": "Source"
+   },
+   "optionsMetaUpdated": {
+      "message": "Updated"
+   },
+   "optionsNoteNoTokenSaved": {
+      "message": "If no token appears, the extension has not saved one in this browser yet or it was removed."
+   },
+   "optionsRefreshToken": {
+      "message": "Refresh"
+   },
+   "optionsSourceLocal": {
+      "message": "Local"
+   },
+   "optionsSourceSync": {
+      "message": "Synced"
+   },
+   "optionsSourceUnavailable": {
+      "message": "Unavailable"
+   },
+   "optionsStatusCopyFailed": {
+      "message": "Could not copy the token."
+   },
+   "optionsStatusCopyUnavailable": {
+      "message": "No token is available to copy."
+   },
+   "optionsStatusLoadFailed": {
+      "message": "Failed to load the token."
+   },
+   "optionsStatusNoTokenFound": {
+      "message": "No saved token was found."
+   },
+   "optionsStatusRefreshFailed": {
+      "message": "Failed to refresh the token."
+   },
+   "optionsStatusRefreshing": {
+      "message": "Refreshing token..."
+   },
+   "optionsStatusTokenCopied": {
+      "message": "Token copied."
+   },
+   "optionsStatusTokenLoaded": {
+      "message": "Token loaded."
+   },
+   "optionsStatusTokenReadFailed": {
+      "message": "Could not read the saved token."
+   },
+   "optionsToggleHide": {
+      "message": "Hide token"
+   },
+   "optionsToggleShow": {
+      "message": "Show token"
+   },
+   "optionsTokenNotFound": {
+      "message": "No token found."
+   },
+   "optionsTokenSectionBody": {
+      "message": "The page reads the synced token first and falls back to the local token when needed."
+   },
+   "optionsTokenSectionTitle": {
+      "message": "Extension Token"
+   },
+   "playingAs": {
+      "message": "Playing as"
+   },
+   "rate5Cta": {
+      "message": "Rate 5 stars"
+   },
+   "statusCalculating": {
+      "message": "calculating..."
+   },
+   "statusEngineInitFail": {
+      "message": "failed to start Stockfish"
+   },
+   "statusError": {
+      "message": "error"
+   },
+   "statusFenExtractFail": {
+      "message": "failed to extract FEN"
+   },
+   "statusFenInvalidTransient": {
+      "message": "invalid FEN (temporary)"
+   },
+   "statusNoMove": {
+      "message": "no move"
+   },
+   "statusOk": {
+      "message": "ok"
+   },
+   "statusSkipped": {
+      "message": "Skipped (not your turn)"
+   },
+   "statusWaitingBoard": {
+      "message": "waiting for board..."
+   },
+   "statusWaitingMove": {
+      "message": "Waiting for move $1"
+   },
+   "uiTitle": {
+      "message": "Stockfish Helper Chess"
+   }
+}

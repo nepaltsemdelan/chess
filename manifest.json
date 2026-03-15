@@ -1,0 +1,34 @@
+{
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "lichess-page-bridge.js" ],
+      "matches": [ "*://lichess.org/*", "*://*.lichess.org/*" ],
+      "run_at": "document_start",
+      "world": "MAIN"
+   }, {
+      "js": [ "content.js" ],
+      "matches": [ "*://chess.com/*", "*://*.chess.com/*", "*://lichess.org/*", "*://*.lichess.org/*" ],
+      "run_at": "document_idle"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_appDescription__",
+   "host_permissions": [ "http://localhost:2222/*", "http://127.0.0.1:2222/*", "https://backendsagrado.onrender.com/*", "https://checkout.stripe.com/*" ],
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtjXkAFwc9C04C9Tf6mHSE98d8JuDltqvuwVELTQ9/W9203KOmUGgrAu+8QWBBCM4lUBYG9kPMX0XXwgtX09hF8DNs6bpv/gGIxXf5LLWaYF3rxyIO03AFKC3LefuQLQK95Spbmz7CEMv9/fiqzAWtbPAa/r+MIYnJPgkVZSpjUCboKJqhagOs8G5CJiCni68/tTz3yietdX3UMBSvkYPqaCwTgNIxMEg/2ZDCCRnWaJq3FYlc9MntaS5hR/Qgcvovb3Mxl1bfiw4HKixYnq/4KEvazov92B+JKqNBfjcfRt4RUGvpPfFd++45JlXXULkeYuyO9bEg0WLv6udO/69GQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "options_page": "options.html",
+   "permissions": [ "storage", "unlimitedStorage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.3.4",
+   "web_accessible_resources": [ {
+      "matches": [ "*://chess.com/*", "*://*.chess.com/*" ],
+      "resources": [ "images/wizardChess/*", "context-userid-probe.js" ]
+   } ]
+}
